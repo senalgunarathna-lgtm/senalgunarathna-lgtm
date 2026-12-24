@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Drive Cloud: turn the drive you already own into your own cloud.">
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="#0d1030" stroke="#343b7a" stroke-width="2"/>
+<g font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+<text x="52" y="70" font-size="15" letter-spacing="4" fill="#5eead4">FEATURED PROJECT</text>
+<text x="50" y="128" font-size="46" font-weight="700" fill="#fff">Drive Cloud</text>
+<text x="52" y="168" font-size="21" fill="#b9c2f5">Turn the drive you already own into your own cloud.</text>
+<text x="52" y="212" font-size="17" fill="#8891c9">Android · Windows · Mac · no subscription</text>
+<g fill="none" stroke="#c7ccff" stroke-width="3">
+<rect x="710" y="92" width="50" height="90" rx="9"/><path d="M727 170h16"/>
+<rect x="1000" y="104" width="112" height="68" rx="10"/><path d="M1000 148h112"/>
+<path d="M760 130C830 70 930 70 1000 130" stroke="#3d468c" stroke-dasharray="4 8"/>
+</g>
+<circle cx="1093" cy="160" r="4" fill="#5eead4"/>
+<circle r="5" fill="#5eead4"><animateMotion dur="3s" begin="-0s" repeatCount="indefinite" path="M760 130 C830 70 930 70 1000 130"/></circle><circle r="5" fill="#5eead4"><animateMotion dur="3s" begin="-1s" repeatCount="indefinite" path="M760 130 C830 70 930 70 1000 130"/></circle><circle r="5" fill="#5eead4"><animateMotion dur="3s" begin="-2s" repeatCount="indefinite" path="M760 130 C830 70 930 70 1000 130"/></circle>
+<g font-size="15" fill="#8891c9" text-anchor="middle"><text x="735" y="212">your phone</text><text x="1056" y="212">your drive</text></g>
+</g></svg>
